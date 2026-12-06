@@ -1,4 +1,4 @@
-# 🍳 Despensa Chef
+# Despensa Chef
 
 Aplicación web (Python + Streamlit) con inicio de sesión que ayuda a decidir qué cocinar con los ingredientes que ya se tienen en casa, para no desperdiciar comida.
 
@@ -33,23 +33,7 @@ En **¿Qué puedo cocinar?**, el botón **✨ Generar recetas** toma tu despensa
 2. Copia `.env.example` como `.env` y llena tus valores.
 3. Ejecuta `schema.sql` en el SQL Editor de Supabase (si ya tenías la tabla `usuarios`, basta con la línea `alter table usuarios add column if not exists password_hash text;`).
 4. En MongoDB Atlas crea la base `despensa_chef` con las colecciones `recetas` y `comentarios`.
-5. `streamlit run app.py` y crea tu cuenta en la pantalla de inicio.
-
-## Desplegar en Streamlit Community Cloud
-
-1. Sube el proyecto a GitHub (verifica que `.env` NO aparezca).
-2. En share.streamlit.io crea la app apuntando a `app.py`.
-3. En **Advanced settings → Secrets** pega:
-
-```toml
-SUPABASE_URL = "https://TU-PROYECTO.supabase.co"
-SUPABASE_KEY = "sb_secret_..."
-MONGO_URI = "mongodb+srv://..."
-MONGO_DB = "despensa_chef"
-AI_API_KEY = "tu_api_key_de_google_ai_studio"
-```
-
-4. En Atlas → Network Access permite `0.0.0.0/0` para que la nube pueda conectarse.
+5. `streamlit run app.py` y crea tu cuenta en la pantalla de inicio
 
 ## Estructura
 
